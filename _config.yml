@@ -1,0 +1,10 @@
+title: Battery Social Club
+description: Community resources for batteries and energy storage.
+baseurl: ""
+url: ""
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
