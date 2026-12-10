@@ -1,0 +1,26 @@
+name: Feature or improvement
+description: Suggest an improvement to the Battery Social Club website.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: Share the problem you are trying to solve so we can understand the value of the suggestion.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to improve?
+      description: Describe the need, limitation, or opportunity.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What do you suggest?
+      description: Describe the change or feature you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add examples, relevant links, or other ideas you considered.
