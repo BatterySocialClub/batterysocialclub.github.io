@@ -1,0 +1,28 @@
+name: Feature or improvement
+description: Suggest an improvement to the Battery Social Club website.
+title: "[Feature]: "
+labels: ["feature", "triage"]
+assignees:
+  - ZryletTC
+type: feature
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What feature would you like to see added or improved?
+      description: Describe the need, limitation, or opportunity.
+      placeholder: Tell us what you want to see improved.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Do you have a solution in mind?
+      description: If you have an idea of how to implement this feature, please describe it here.
+      placeholder: e.g. A new page, form, feature, or some other change to the website.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add any other context or screenshots here.
+      placeholder: Are there any examples, relevant links, or other ideas you considered?
