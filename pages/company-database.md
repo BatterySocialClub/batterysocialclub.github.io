@@ -47,3 +47,16 @@ permalink: /company-database/
     <p>Graphite and downstream anode material development.</p>
   </article>
 </div>
+
+<section class="database-links" aria-label="External battery databases">
+  <a class="database-door" href="https://www.nlr.gov/transportation/li-ion-battery-supply-chain-database" target="_blank" rel="noopener noreferrer">
+    <span class="database-door-label">NAATBatt</span>
+    <strong>Lithium-Ion Battery Supply Chain Database</strong>
+    <span class="database-door-arrow" aria-hidden="true">↗</span>
+  </a>
+  <a class="database-door" href="https://batterybusinessdirectory.org/" target="_blank" rel="noopener noreferrer">
+    <span class="database-door-label">Volta Foundation</span>
+    <strong>Battery Business Directory</strong>
+    <span class="database-door-arrow" aria-hidden="true">↗</span>
+  </a>
+</section>
