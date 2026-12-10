@@ -4,23 +4,31 @@ title: "[Feature]: "
 body:
   - type: markdown
     attributes:
-      value: Share the problem you are trying to solve so we can understand the value of the suggestion.
+      value: Explain the need behind your suggestion so we can understand who it helps and why.
   - type: textarea
     id: problem
     attributes:
-      label: What would you like to improve?
-      description: Describe the need, limitation, or opportunity.
+      label: What need or problem would this address?
+      description: Describe the current limitation or opportunity.
+      placeholder: I would like to ... because ...
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Who would benefit?
+      description: For example, visitors, contributors, or people exploring the battery industry.
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: What do you suggest?
-      description: Describe the change or feature you have in mind.
+      label: What change do you have in mind?
+      description: Describe the outcome you would like; implementation details are optional.
     validations:
       required: true
   - type: textarea
-    id: context
+    id: alternatives
     attributes:
-      label: Additional context
-      description: Add examples, relevant links, or other ideas you considered.
+      label: Alternatives or additional context
+      description: Share examples, relevant links, or other approaches you have considered.

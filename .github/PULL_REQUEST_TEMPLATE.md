@@ -1,17 +1,20 @@
 ## Summary
 
-<!-- Briefly describe what this pull request changes and why. -->
+<!-- What changed, and why? -->
 
 ## Related issue
 
-<!-- Link an issue, or write "N/A". -->
+<!-- Link related issues, e.g. Closes #123, or write "N/A". -->
 
-## Verification
+## Testing
 
-- [ ] I checked the affected pages locally.
-- [ ] I checked the change at mobile and desktop widths.
-- [ ] I checked links and content for accuracy.
+<!-- Describe the tests or manual checks you ran, and their results. Include "Not run" with a reason if applicable. -->
 
-## Screenshots
+## Screenshots (if applicable)
 
-<!-- Add before/after screenshots for visual changes, or write "N/A". -->
+<!-- For visual changes, include before/after screenshots and note the viewport or device. Otherwise write "N/A". -->
+
+## Checklist
+
+- [ ] I reviewed my changes for accuracy and unintended effects.
+- [ ] I updated relevant documentation or content, if needed.

@@ -4,20 +4,27 @@ title: "[Bug]: "
 body:
   - type: markdown
     attributes:
-      value: Before submitting, check whether this issue has already been reported.
-  - type: textarea
-    id: problem
+      value: Check whether this bug has already been reported before opening a new issue.
+  - type: input
+    id: page
     attributes:
-      label: What happened?
-      description: Describe the problem and where you encountered it.
-      placeholder: Tell us what you saw.
+      label: Page or URL
+      description: Where did you encounter the problem?
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What went wrong?
+      description: Describe what you saw and why it seems incorrect.
     validations:
       required: true
   - type: textarea
     id: reproduce
     attributes:
       label: Steps to reproduce
-      description: Include the page URL and steps someone can follow to see the issue.
+      description: List the steps someone can follow to see the same problem.
       placeholder: |
         1. Go to ...
         2. Select ...
@@ -27,17 +34,17 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: What did you expect to happen?
+      label: What did you expect to happen instead?
     validations:
       required: true
   - type: input
-    id: browser
+    id: environment
     attributes:
-      label: Browser and device
-      description: Include versions if known.
-      placeholder: e.g. Firefox on Android
+      label: Browser, device, and operating system
+      description: Include versions if known, or leave blank if not relevant.
+      placeholder: e.g. Firefox 123 on Android 14
   - type: textarea
-    id: additional
+    id: evidence
     attributes:
-      label: Screenshots or additional context
-      description: Add screenshots or any other details that may help.
+      label: Screenshots or other context
+      description: Add screenshots, error messages, or other details that could help us investigate.
