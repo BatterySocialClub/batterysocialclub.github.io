@@ -1,20 +1,19 @@
-## Summary
+<!--- Provide a general summary of your changes in the Title above -->
+## Description
+<!--- Describe your changes in detail here -->
 
-<!-- What changed, and why? -->
 
-## Related issue
+## Motivation and Context
+<!--- Why is this change required? What problem does it solve? -->
+<!--- If it fixes an open issue, please link to the issue here. -->
+<!--- You can say something like "Closes #3" or "Resolves #10" -->
 
-<!-- Link related issues, e.g. Closes #123, or write "N/A". -->
 
-## Testing
+## How Has This Been Tested?
+<!--- Please describe in detail how you tested your changes. -->
+<!--- Include details of your testing environment and how you -->
+<!--- observed the desired results. -->
 
-<!-- Describe the tests or manual checks you ran, and their results. Include "Not run" with a reason if applicable. -->
 
-## Screenshots (if applicable)
-
-<!-- For visual changes, include before/after screenshots and note the viewport or device. Otherwise write "N/A". -->
-
-## Checklist
-
-- [ ] I reviewed my changes for accuracy and unintended effects.
-- [ ] I updated relevant documentation or content, if needed.
+## Screenshots
+<!-- Add before/after screenshots for visual changes, or write "N/A". -->

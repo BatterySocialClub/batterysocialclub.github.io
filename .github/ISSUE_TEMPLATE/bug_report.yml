@@ -1,10 +1,14 @@
 name: Bug report
 description: Report a problem with the Battery Social Club website.
 title: "[Bug]: "
+labels: ["bug", "triage"]
+assignees:
+  - ZryletTC
+type: bug
 body:
   - type: markdown
     attributes:
-      value: Check whether this bug has already been reported before opening a new issue.
+      value: "**Before submitting, please check whether this issue has already been reported!**"
   - type: input
     id: page
     attributes:
@@ -14,10 +18,11 @@ body:
     validations:
       required: true
   - type: textarea
-    id: description
+    id: problem
     attributes:
-      label: What went wrong?
-      description: Describe what you saw and why it seems incorrect.
+      label: What happened?
+      description: Describe the problem and where you encountered it.
+      placeholder: Tell us what you saw.
     validations:
       required: true
   - type: textarea
@@ -34,17 +39,17 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: What did you expect to happen instead?
-    validations:
-      required: true
+      label: Expected behavior
+      description: What did you expect to happen?
+      placeholder: e.g. The form should send me an email confirmation
   - type: input
     id: environment
     attributes:
       label: Browser, device, and operating system
-      description: Include versions if known, or leave blank if not relevant.
+      description: Include versions, if known.
       placeholder: e.g. Firefox 123 on Android 14
   - type: textarea
-    id: evidence
+    id: additional
     attributes:
       label: Screenshots or other context
-      description: Add screenshots, error messages, or other details that could help us investigate.
+      description: Add screenshots, error messages, or any other details that could help us investigate.
