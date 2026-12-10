@@ -1,5 +1,5 @@
 # Battery Social Club Website
-This repository holds the files that make up our website. Check it out at [batterysocialclub.github.io](batterysocialclub.github.io)
+This repository holds the files that make up our website. Check it out at [batterysocialclub.github.io](https://batterysocialclub.github.io/)
 
 If you'd like to suggest new features or note any bugs, please use these buttons to submit an issue:
 
