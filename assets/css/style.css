@@ -462,6 +462,7 @@ main > h1 {
   background: var(--white);
 }
 
+<<<<<<< HEAD
 .bulletin-board {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -540,6 +541,8 @@ main > h1 {
   letter-spacing: -0.045em;
 }
 
+=======
+>>>>>>> d3f8728b9ca477393d3ec5ef17aaa922295cd4d3
 @media (max-width: 760px) {
   .site-header { min-height: 76px; }
   .menu-button {
@@ -579,6 +582,7 @@ main > h1 {
 
   .database-links { grid-template-columns: 1fr; margin: 44px 0; }
   .database-door { min-height: 180px; }
+<<<<<<< HEAD
   .bulletin-board { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 24px; gap: 20px; }
   .job-note { min-height: 150px; padding: 18px; }
 }
@@ -586,4 +590,6 @@ main > h1 {
 @media (max-width: 420px) {
   .bulletin-board { gap: 16px; padding: 18px; border-width: 6px; }
   .job-note { min-height: 132px; padding: 14px; }
+=======
+>>>>>>> d3f8728b9ca477393d3ec5ef17aaa922295cd4d3
 }

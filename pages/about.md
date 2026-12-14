@@ -8,7 +8,7 @@ permalink: /about/
 <div class="about-layout">
   <div>
     <p class="lead">We make the battery ecosystem easier to explore.</p>
-    <p>Battery Social Club is an independent community for sharing knowledge across the full battery lifecycle—from raw materials and cell chemistry to manufacturing, use, reuse, and recycling.</p>
+    <p>The Battery Social Club is a community for scientists, engineers, and industry professionals working across battery science. Founded by PhD students and industry professionals, we believe working on batteries should be accessible to everyone. Here you'll find the resources that are often passed around by word of mouth: companies to watch, conferences worth attending, and opportunities across the field, all in one place.</p>
   </div>
   <aside class="about-note">
     <p class="eyebrow">Our principles</p>
