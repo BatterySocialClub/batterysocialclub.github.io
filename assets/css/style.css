@@ -462,6 +462,84 @@ main > h1 {
   background: var(--white);
 }
 
+.bulletin-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 36px);
+  margin: 32px 0 76px;
+  padding: clamp(28px, 5vw, 64px);
+  border: 8px solid var(--ink);
+  background-color: #b9855c;
+  background-image:
+    radial-gradient(ellipse at 18% 28%, rgb(255 255 255 / 9%) 0 1px, transparent 2px),
+    radial-gradient(ellipse at 72% 68%, rgb(46 26 12 / 12%) 0 1px, transparent 2px),
+    repeating-linear-gradient(8deg, transparent 0 7px, rgb(70 39 20 / 5%) 8px 9px);
+  background-size: 19px 17px, 23px 21px, auto;
+  box-shadow: 10px 10px 0 var(--line);
+}
+
+.job-note {
+  position: relative;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px;
+  background: #fff3a8;
+  box-shadow: 4px 7px 0 rgb(23 25 24 / 22%);
+  transform: rotate(-2deg);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.job-note:nth-child(4n + 2) {
+  background: #f6f1dc;
+  transform: rotate(2deg);
+}
+
+.job-note:nth-child(4n + 3) {
+  background: #d8ff8a;
+  transform: rotate(-1deg);
+}
+
+.job-note:nth-child(4n) {
+  background: #ffd5a1;
+  transform: rotate(1.5deg);
+}
+
+.job-note::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background: var(--acid);
+  box-shadow: 1px 2px 0 rgb(23 25 24 / 35%);
+  transform: translateX(-50%);
+}
+
+.job-note:hover {
+  z-index: 1;
+  box-shadow: 8px 11px 0 rgb(23 25 24 / 28%);
+  transform: translateY(-5px) rotate(0);
+}
+
+.job-note-number {
+  align-self: flex-end;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.job-note h2 {
+  margin: 28px 0 0;
+  font-size: clamp(20px, 2.2vw, 28px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
 @media (max-width: 760px) {
   .site-header { min-height: 76px; }
   .menu-button {
@@ -501,4 +579,11 @@ main > h1 {
 
   .database-links { grid-template-columns: 1fr; margin: 44px 0; }
   .database-door { min-height: 180px; }
+  .bulletin-board { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 24px; gap: 20px; }
+  .job-note { min-height: 150px; padding: 18px; }
+}
+
+@media (max-width: 420px) {
+  .bulletin-board { gap: 16px; padding: 18px; border-width: 6px; }
+  .job-note { min-height: 132px; padding: 14px; }
 }
